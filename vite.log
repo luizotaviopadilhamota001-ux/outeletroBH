@@ -1,0 +1,44 @@
+[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - `__dirname` (vite.config.ts:8:41). Use `import.meta.dirname` instead
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.[39m
+
+  [32m[1mVITE[22m v8.4.5[39m  [2mready in [0m[1m884[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m11:20:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [optimizer] bundling dependencies...
+[2m11:41:01[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mBase UI: A component that acts as a button expected a native <button> because the `nativeButton` prop is true. Rendering a non-<button> removes native button semantics, which can impact forms and accessibility. Use a real <button> in the `render` prop, or set `nativeButton` to `false`.
+    at Button (http://127.0.0.1:5173/src/components/ui/button.tsx:33:25)
+    at ProdutoCard (http://127.0.0.1:5173/src/App.tsx:207:31)
+    at http://127.0.0.1:5173/src/App.tsx:559:56
+    at Array.map (<anonymous>)
+    at http://127.0.0.1:5173/src/App.tsx:559:29
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx:529:16)
+[2m11:41:01[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mBase UI: A component that acts as a button expected a native <button> because the `nativeButton` prop is true. Rendering a non-<button> removes native button semantics, which can impact forms and accessibility. Use a real <button> in the `render` prop, or set `nativeButton` to `false`.
+    at http://127.0.0.1:5173/src/App.tsx:559:56
+    at Array.map (<anonymous>)
+    at http://127.0.0.1:5173/src/App.tsx:559:29
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx:529:16)
+[2m11:44:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m11:51:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mBase UI: A component that acts as a button expected a native <button> because the `nativeButton` prop is true. Rendering a non-<button> removes native button semantics, which can impact forms and accessibility. Use a real <button> in the `render` prop, or set `nativeButton` to `false`.
+    at Button (http://127.0.0.1:5173/src/components/ui/button.tsx:33:25)
+    at ProdutoCard (http://127.0.0.1:5173/src/App.tsx?t=1797950657660:274:31)
+    at http://127.0.0.1:5173/src/App.tsx?t=1797950657660:626:56
+    at Array.map (<anonymous>)
+    at http://127.0.0.1:5173/src/App.tsx?t=1797950657660:626:29
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1797950657660:596:16)
+[2m11:51:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mBase UI: A component that acts as a button expected a native <button> because the `nativeButton` prop is true. Rendering a non-<button> removes native button semantics, which can impact forms and accessibility. Use a real <button> in the `render` prop, or set `nativeButton` to `false`.
+    at ProdutoCard (http://127.0.0.1:5173/src/App.tsx?t=1797950657660:274:31)
+    at http://127.0.0.1:5173/src/App.tsx?t=1797950657660:626:56
+    at Array.map (<anonymous>)
+    at http://127.0.0.1:5173/src/App.tsx?t=1797950657660:626:29
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1797950657660:596:16)
+[2m11:51:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mBase UI: A component that acts as a button expected a native <button> because the `nativeButton` prop is true. Rendering a non-<button> removes native button semantics, which can impact forms and accessibility. Use a real <button> in the `render` prop, or set `nativeButton` to `false`.
+    at http://127.0.0.1:5173/src/App.tsx?t=1797950657660:626:56
+    at Array.map (<anonymous>)
+    at http://127.0.0.1:5173/src/App.tsx?t=1797950657660:626:29
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1797950657660:596:16)
